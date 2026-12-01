@@ -11,200 +11,200 @@
     {
       "id": 1,
       "brandName": "AURA",
-      "companyName": "MIMYO Co., Ltd.",
+      "companyName": "ONE GLOBAL KOREA CO., LTD",
       "companyNameEn": "",
-      "category": "beauty",
-      "categoryText": "K-Beauty",
-      "productName": "Basic skincare products",
+      "category": "food",
+      "categoryText": "K-Food",
+      "productName": "Caramel candy",
       "productNameEn": "",
-      "description": "미묘의 기초화장품 제품입니다.",
+      "description": "원글로벌코리아의 카라멜캔디 제품입니다.",
       "productImages": [
         "1-1.png"
       ],
-      "hasHalal": false,
-      "siteUrl": "https://www.amazon.com/stores/page/B08D573C-9E91-460B-904E-E939358DA2E3",
-      "x": 41.14,
-      "y": 40.66
+      "hasHalal": true,
+      "siteUrl": "http://www.instagram.com/hungry_kim7",
+      "x": 90.76,
+      "y": 49.34
     },
     {
       "id": 2,
       "brandName": "AURA",
-      "companyName": "VONESTIS Co., Ltd.",
+      "companyName": "IBL COMPANY CO.,LTD",
       "companyNameEn": "",
       "category": "beauty",
       "categoryText": "K-Beauty",
-      "productName": "Basic skincare products",
+      "productName": "Basic Skincare Products",
       "productNameEn": "",
-      "description": "본에스티스의 기초화장품 제품입니다.",
+      "description": "주식회사 아이비엘컴퍼니의 기초화장품 제품입니다.",
       "productImages": [
         "2-1.png"
       ],
       "hasHalal": false,
-      "siteUrl": "https://www.qoo10.jp/shop/picore",
-      "x": 43.47,
-      "y": 48.21
+      "siteUrl": "https://essenpick.com/",
+      "x": 59.16,
+      "y": 64.11
     },
     {
       "id": 3,
       "brandName": "AURA",
-      "companyName": "L'MORE",
+      "companyName": "SKINNPLUS",
       "companyNameEn": "",
       "category": "beauty",
       "categoryText": "K-Beauty",
-      "productName": "Basic skincare products",
+      "productName": "Basic Skincare Products",
       "productNameEn": "",
-      "description": "엘모어의 기초화장품 제품입니다.",
+      "description": "스킨앤플러스의 기초화장품 제품입니다.",
       "productImages": [
         "3-1.png"
       ],
       "hasHalal": false,
-      "siteUrl": "www.glanmoor.com",
-      "x": 63.52,
-      "y": 39.96
+      "siteUrl": "https://saintfran.com/",
+      "x": 69.46,
+      "y": 56.69
     },
     {
       "id": 4,
       "brandName": "AURA",
-      "companyName": "GSP Trading Co.,Ltd",
+      "companyName": "RINGTHEBELL CO.,LTD",
       "companyNameEn": "",
       "category": "beauty",
       "categoryText": "K-Beauty",
-      "productName": "Makeup tools",
+      "productName": "Basic Skincare Products",
       "productNameEn": "",
-      "description": "지에스피트레이딩의 화장소품 제품입니다.",
+      "description": "주식회사 링더벨의 기초화장품 제품입니다.",
       "productImages": [
         "4-1.png"
       ],
       "hasHalal": false,
-      "siteUrl": "https://ohgnusen.imweb.me/",
-      "x": 31.14,
-      "y": 40.22
+      "siteUrl": "https://www.stylekorean.com/search?keyword=resear",
+      "x": 63.04,
+      "y": 48.45
     },
     {
       "id": 5,
       "brandName": "AURA",
-      "companyName": "KAINE INC.",
+      "companyName": "WEEKENDERS CO.,LTD",
       "companyNameEn": "",
-      "category": "beauty",
-      "categoryText": "K-Beauty",
-      "productName": "Basic skincare products",
+      "category": "food",
+      "categoryText": "K-Food",
+      "productName": "Fruit Juice",
       "productNameEn": "",
-      "description": "카이네의 기초화장품 제품입니다.",
+      "description": "위켄더스의 과일주스 제품입니다.",
       "productImages": [
         "5-1.png"
       ],
       "hasHalal": false,
-      "siteUrl": "https://kaine.com/",
-      "x": 42.7,
-      "y": 56.53
+      "siteUrl": "https://frutrip.com/",
+      "x": 9.24,
+      "y": 47.97
     },
     {
       "id": 6,
       "brandName": "AURA",
-      "companyName": "PINE TORTE",
+      "companyName": "FG-BEAUTY CO., LTD",
       "companyNameEn": "",
       "category": "beauty",
       "categoryText": "K-Beauty",
-      "productName": "Basic skincare products",
+      "productName": "Basic Skincare Products",
       "productNameEn": "",
-      "description": "파인토르테의 기초화장품 제품입니다.",
+      "description": "주식회사 에프지뷰티의 기초화장품 제품입니다.",
       "productImages": [
         "6-1.png"
       ],
       "hasHalal": false,
-      "siteUrl": "https://www.amazon.com/stores/Treeannsea/page/7CAB5257-6838-4322-96EB-155E9D8BD458?lp_asin=B0FJ27TM8S&ref_=ast_bln",
-      "x": 69.91,
-      "y": 64
+      "siteUrl": "https://fgbeauty.com/",
+      "x": 59.47,
+      "y": 48.18
     },
     {
       "id": 7,
       "brandName": "AURA",
-      "companyName": "PAIRGREEN INC",
+      "companyName": "H.N Global Holdings",
       "companyNameEn": "",
       "category": "beauty",
       "categoryText": "K-Beauty",
-      "productName": "Basic skincare products, color cosmetics",
+      "productName": "Basic Skincare Products",
       "productNameEn": "",
-      "description": "페어그린의 기초화장품, 색조화장품 제품입니다.",
+      "description": "에이치.앤.글로벌 홀딩스의 기초화장품 제품입니다.",
       "productImages": [
         "7-1.png"
       ],
       "hasHalal": false,
-      "siteUrl": "https://www.amazon.com/dp/B07Y2X88MW",
-      "x": 41.73,
-      "y": 48.29
+      "siteUrl": "https://en.beautyabide.com/",
+      "x": 70.31,
+      "y": 48.25
     },
     {
       "id": 8,
       "brandName": "AURA",
-      "companyName": "KYU international",
+      "companyName": "vivlab",
       "companyNameEn": "",
       "category": "beauty",
       "categoryText": "K-Beauty",
-      "productName": "Spot patch",
+      "productName": "Basic Skincare Products",
       "productNameEn": "",
-      "description": "규인터내셔널의 여드름 패치 제품입니다.",
+      "description": "비브랩의 기초화장품 제품입니다.",
       "productImages": [
         "8-1.png"
       ],
       "hasHalal": false,
-      "siteUrl": "https://www.kyulab.co/",
-      "x": 70.58,
-      "y": 48.29
+      "siteUrl": "https://www.amazon.com/s?k=vivlab&rh=p_6%3AA2L8WFOW2KV4HV&dc&crid=1549WH2MIBJKP&qid=1794380964&rnid=331556011&sprefix=vivla%2Caps%2C357&ref=sr_nr_p_6_1&ds=v1%3A6t2JQnsWHLvxO3p0hetOvnRQuFaaVBgAh9HysSbX158",
+      "x": 56.75,
+      "y": 40.01
     },
     {
       "id": 9,
       "brandName": "AURA",
-      "companyName": "GreenTrend",
+      "companyName": "BeautyXlab Inc.",
       "companyNameEn": "",
       "category": "beauty",
       "categoryText": "K-Beauty",
-      "productName": "Basic skincare products",
+      "productName": "Basic Skincare Products",
       "productNameEn": "",
-      "description": "그린트렌드의 기초화장품 제품입니다.",
+      "description": "주식회사 뷰티엑스랩의 기초화장품 제품입니다.",
       "productImages": [
         "9-1.png"
       ],
       "hasHalal": false,
-      "siteUrl": "https://www.qoo10.jp/shop/Stayyounger365",
-      "x": 68.17,
-      "y": 40.51
+      "siteUrl": "https://a.co/d/064dzWMT",
+      "x": 35.94,
+      "y": 55.94
     },
     {
       "id": 10,
       "brandName": "AURA",
-      "companyName": "MINK I",
+      "companyName": "FICC Co., Ltd.",
       "companyNameEn": "",
       "category": "beauty",
       "categoryText": "K-Beauty",
-      "productName": "Hair tools",
+      "productName": "Basic Skincare Products",
       "productNameEn": "",
-      "description": "밍크아이의 헤어기기 제품입니다.",
+      "description": "에프아이씨씨 주식회사의 기초화장품 제품입니다.",
       "productImages": [
         "10-1.png"
       ],
       "hasHalal": false,
-      "siteUrl": "https://www.amazon.com/Volumizing-Booster-Long-Lasting-Ergonomic-Mornings/dp/B0DHGFH4Y9/ref=",
-      "x": 30.53,
-      "y": 63.87
+      "siteUrl": "https://www.amazon.com/-/ko/stores/Arocell/page/BFC1E19C-65D8-4B06-8535-DC2510B71055?lp_asin=B0FT3KF2NP&ref_=ast_bln&store_ref=bl_ast_dp_brandlogo_sto",
+      "x": 42.75,
+      "y": 48.38
     },
     {
       "id": 11,
       "brandName": "AURA",
-      "companyName": "CNK COMPANY CO.,LTD",
+      "companyName": "VNL CO.LTD",
       "companyNameEn": "",
       "category": "beauty",
       "categoryText": "K-Beauty",
-      "productName": "Basic skincare products",
+      "productName": "Skincare & Makeup Products",
       "productNameEn": "",
-      "description": "씨엔케이컴퍼니의 기초화장품 제품입니다.",
+      "description": "주식회사 브이엔엘의 기초, 색조화장품 제품입니다.",
       "productImages": [
         "11-1.png"
       ],
       "hasHalal": false,
-      "siteUrl": "http://www.cnk210706.cafe24.com/shop3/",
-      "x": 32.47,
-      "y": 48.23
+      "siteUrl": "https://www.qoo10.jp/shop/vinnejp",
+      "x": 57.57,
+      "y": 64.11
     },
     {
       "id": 12,
@@ -213,790 +213,790 @@
       "companyNameEn": "",
       "category": "beauty",
       "categoryText": "K-Beauty",
-      "productName": "Basic skincare products, color cosmetics",
+      "productName": "Skincare & Makeup Products",
       "productNameEn": "",
-      "description": "웰코스의 기초화장품, 색조화장품 제품입니다.",
+      "description": "(주)웰코스의 기초, 색조화장품 제품입니다.",
       "productImages": [
         "12-1.png"
       ],
       "hasHalal": false,
-      "siteUrl": "https://www.amazon.com/-/ko/stores/FRUDIA/page/C9160406-60D1-474D-BEC6-5BA4A0866A45 lp_asin=B0FJZW7PNL&ref_=ast_bln&store_ref=bl_ast_dp_brandLogo_sto",
-      "x": 40.86,
-      "y": 56.38
+      "siteUrl": "https://www.yesstyle.com/en/list.html?q=frudia&bpt=48",
+      "x": 41.4,
+      "y": 40.55
     },
     {
       "id": 13,
-      "brandName": "AURA",
-      "companyName": "COSBON",
-      "companyNameEn": "",
-      "category": "beauty",
-      "categoryText": "K-Beauty",
-      "productName": "Color cosmetics",
-      "productNameEn": "",
-      "description": "코스본의 색조화장품 제품입니다.",
-      "productImages": [
-        "13-1.png"
-      ],
-      "hasHalal": false,
-      "siteUrl": "https://www.qoo10.jp/shop/cosbon",
-      "x": 58.38,
-      "y": 63.85
-    },
-    {
-      "id": 14,
-      "brandName": "AURA",
-      "companyName": "AceBiome Inc.",
-      "companyNameEn": "",
-      "category": "food",
-      "categoryText": "K-Food",
-      "productName": "Health functional food",
-      "productNameEn": "",
-      "description": "에이스바이옴의 건강기능식품 제품입니다.",
-      "productImages": [
-        "14-1.png"
-      ],
-      "hasHalal": false,
-      "siteUrl": "https://en.bnrmall.com/",
-      "x": 7.25,
-      "y": 48.52
-    },
-    {
-      "id": 15,
-      "brandName": "AURA",
-      "companyName": "ECOLINE Co Ltd",
-      "companyNameEn": "",
-      "category": "food",
-      "categoryText": "K-Food",
-      "productName": "Food, sauce, seasoned sauce",
-      "productNameEn": "",
-      "description": "에코라인의 식품, 소스, 양념소스 제품입니다.",
-      "productImages": [
-        "15-1.png"
-      ],
-      "hasHalal": false,
-      "siteUrl": "https://www.ebay.com/sch/i.html?item=397528814105&rt=nc&_trksid=p4429486.m3561.l170197&_ssn=ecolinekorea",
-      "x": 2.59,
-      "y": 74.12
-    },
-    {
-      "id": 16,
-      "brandName": "AURA",
-      "companyName": "WKNDRS Inc.",
-      "companyNameEn": "",
-      "category": "food",
-      "categoryText": "K-Food",
-      "productName": "Beverages, snack",
-      "productNameEn": "",
-      "description": "위켄더스의 음료, 스낵 제품입니다.",
-      "productImages": [
-        "16-1.png"
-      ],
-      "hasHalal": false,
-      "siteUrl": "https://frutrip.com/",
-      "x": 7.69,
-      "y": 65.56
-    },
-    {
-      "id": 17,
       "brandName": "AURA",
       "companyName": "UD Company Co., Ltd",
       "companyNameEn": "",
       "category": "food",
       "categoryText": "K-Food",
-      "productName": "Candies, other processed products, fruits and vegetables, mixed beverages, etc",
+      "productName": "Health Functional Foods",
       "productNameEn": "",
-      "description": "유디컴퍼니의 캔디류, 기타가공품, 과채가공품, 혼합음료 등 제품입니다.",
+      "description": "유디컴퍼니의 건강기능식품 제품입니다.",
       "productImages": [
-        "17-1.png"
+        "13-1.png"
       ],
       "hasHalal": false,
       "siteUrl": "https://www.qoo10.jp/shop/radimery",
-      "x": 9.82,
-      "y": 48.13
+      "x": 4.1,
+      "y": 63.09
     },
     {
-      "id": 18,
-      "brandName": "AURA",
-      "companyName": "Woomtree Corporation",
-      "companyNameEn": "",
-      "category": "food",
-      "categoryText": "K-Food",
-      "productName": "Sauce products",
-      "productNameEn": "",
-      "description": "움트리의 소스류 제품입니다.",
-      "productImages": [
-        "18-1.png"
-      ],
-      "hasHalal": true,
-      "siteUrl": "https://woomtree.co.kr/en/",
-      "x": 5.08,
-      "y": 73.34
-    },
-    {
-      "id": 19,
-      "brandName": "AURA",
-      "companyName": "ONE GLOBAL KOREA CO., LTD.",
-      "companyNameEn": "",
-      "category": "food",
-      "categoryText": "K-Food",
-      "productName": "Caramel candy",
-      "productNameEn": "",
-      "description": "원글로벌코리아의 카라멜캔디 제품입니다.",
-      "productImages": [
-        "19-1.png"
-      ],
-      "hasHalal": true,
-      "siteUrl": "https://www.tradekorea.com/product/detail/P844048/HUNGRY-KIM-K-CARAMEL.html",
-      "x": 2.31,
-      "y": 40.43
-    },
-    {
-      "id": 20,
-      "brandName": "AURA",
-      "companyName": "EPLEME CO., LTD.",
-      "companyNameEn": "",
-      "category": "beauty",
-      "categoryText": "K-Beauty",
-      "productName": "Basic skincare products",
-      "productNameEn": "",
-      "description": "(주)이플미의 기초화장품 제품입니다.",
-      "productImages": [
-        "20-1.png"
-      ],
-      "hasHalal": false,
-      "siteUrl": "https://epleme.cafe24.com/shop2/",
-      "x": 57.43,
-      "y": 56.61
-    },
-    {
-      "id": 21,
-      "brandName": "AURA",
-      "companyName": "JD T&T",
-      "companyNameEn": "",
-      "category": "beauty",
-      "categoryText": "K-Beauty",
-      "productName": "Basic skincare products",
-      "productNameEn": "",
-      "description": "주식회사 제이디티앤티의 기초화장품 제품입니다.",
-      "productImages": [
-        "21-1.png"
-      ],
-      "hasHalal": false,
-      "siteUrl": "https://www.qoo10.jp/shop/feelody",
-      "x": 67.53,
-      "y": 56.15
-    },
-    {
-      "id": 22,
-      "brandName": "AURA",
-      "companyName": "RINGTHEBELL Co., Ltd",
-      "companyNameEn": "",
-      "category": "beauty",
-      "categoryText": "K-Beauty",
-      "productName": "Basic skincare products",
-      "productNameEn": "",
-      "description": "주식회사 링더벨의 기초화장품 제품입니다.",
-      "productImages": [
-        "22-1.png"
-      ],
-      "hasHalal": false,
-      "siteUrl": "https://www.stylekorean.com/search?keyword=resear",
-      "x": 63.56,
-      "y": 57
-    },
-    {
-      "id": 23,
-      "brandName": "AURA",
-      "companyName": "Twelve global Inc.",
-      "companyNameEn": "",
-      "category": "beauty",
-      "categoryText": "K-Beauty",
-      "productName": "Basic skincare products",
-      "productNameEn": "",
-      "description": "주식회사 트웰브글로벌의 기초화장품 (미스트앰플) 제품입니다.",
-      "productImages": [
-        "23-1.png"
-      ],
-      "hasHalal": false,
-      "siteUrl": "https://www.qoo10.jp/gmkt.inc/Search/brand.aspx?brandno=138835",
-      "x": 69.17,
-      "y": 56.15
-    },
-    {
-      "id": 24,
+      "id": 14,
       "brandName": "AURA",
       "companyName": "JAMINKYUNG CO., LTD",
       "companyNameEn": "",
       "category": "beauty",
       "categoryText": "K-Beauty",
-      "productName": "Basic skincare products",
+      "productName": "Basic Skincare Products",
       "productNameEn": "",
-      "description": "(주) 자민경의 스킨케어 제품입니다.",
+      "description": "자민경의 기초화장품 제품입니다.",
       "productImages": [
-        "24-1.png"
+        "14-1.png"
       ],
       "hasHalal": false,
-      "siteUrl": "https://www.amazon.com/stores/page/02792E5E-76E8-4897-A779-0E0F52430DF7?ingress=2&lp_context_asin=B0FLQ4DYT6&lp_context_query=jaminkyung&visitId=ffa97bf0-f1fb-4e4b-8b86-746147ea436c&store_ref=bl_ast_dp_brandlogo_sto&ref_=ast_bln",
-      "x": 68.22,
-      "y": 64.08
+      "siteUrl": "https://en.jaminkyung.kr/",
+      "x": 64.35,
+      "y": 47.97
     },
     {
-      "id": 25,
-      "brandName": "AURA",
-      "companyName": "EARTHAT",
-      "companyNameEn": "",
-      "category": "beauty",
-      "categoryText": "K-Beauty",
-      "productName": "Basic skincare products",
-      "productNameEn": "",
-      "description": "얼댓의 기초화장품 제품입니다.",
-      "productImages": [
-        "25-1.png"
-      ],
-      "hasHalal": false,
-      "siteUrl": "https://skin-seoul.com/brand/earthat/",
-      "x": 37.49,
-      "y": 48.06
-    },
-    {
-      "id": 26,
+      "id": 15,
       "brandName": "AURA",
       "companyName": "LARA CLARA Inc.",
       "companyNameEn": "",
       "category": "beauty",
       "categoryText": "K-Beauty",
-      "productName": "Color cosmetics, Basic skincare products",
+      "productName": "Skincare & Makeup Products",
       "productNameEn": "",
-      "description": "주식회사 라라클라라의 색조화장품/기초화장품 등 제품입니다.",
+      "description": "주식회사 라라클라라의 기초, 색조화장품 제품입니다.",
+      "productImages": [
+        "15-1.png"
+      ],
+      "hasHalal": false,
+      "siteUrl": "https://en.laraclara.co.kr/",
+      "x": 43.31,
+      "y": 40.48
+    },
+    {
+      "id": 16,
+      "brandName": "AURA",
+      "companyName": "TWOK INTERNATIONAL Co.,Ltd.",
+      "companyNameEn": "",
+      "category": "beauty",
+      "categoryText": "K-Beauty",
+      "productName": "Nail Care",
+      "productNameEn": "",
+      "description": "주식회사 투케이인터내셔널의 네일 제품입니다.",
+      "productImages": [
+        "16-1.png"
+      ],
+      "hasHalal": false,
+      "siteUrl": "https://www.amazon.com/dp/B0HFN1QTYH?th=1",
+      "x": 30.65,
+      "y": 64.32
+    },
+    {
+      "id": 17,
+      "brandName": "AURA",
+      "companyName": "AR COMPANY",
+      "companyNameEn": "",
+      "category": "beauty",
+      "categoryText": "K-Beauty",
+      "productName": "Basic Skincare Products",
+      "productNameEn": "",
+      "description": "에이알컴퍼니의 기초화장품 제품입니다.",
+      "productImages": [
+        "17-1.png"
+      ],
+      "hasHalal": false,
+      "siteUrl": "http://en.behanique.com/",
+      "x": 64.19,
+      "y": 56.76
+    },
+    {
+      "id": 18,
+      "brandName": "AURA",
+      "companyName": "FINDIVE Co., Ltd.",
+      "companyNameEn": "",
+      "category": "beauty",
+      "categoryText": "K-Beauty",
+      "productName": "Basic Skincare Products",
+      "productNameEn": "",
+      "description": "주식회사 파인다이브의 기초화장품 제품입니다.",
+      "productImages": [
+        "18-1.png"
+      ],
+      "hasHalal": false,
+      "siteUrl": "https://www.amazon.com/stores/FINDIVE/page/43FEEAC6-6B70-4EF6-BE81-8F7DA50D2E77",
+      "x": 56.82,
+      "y": 56.49
+    },
+    {
+      "id": 19,
+      "brandName": "AURA",
+      "companyName": "Bluezonwide",
+      "companyNameEn": "",
+      "category": "beauty",
+      "categoryText": "K-Beauty",
+      "productName": "Skincare & Makeup Products",
+      "productNameEn": "",
+      "description": "블루존와이드의 기초, 색조화장품 제품입니다.",
+      "productImages": [
+        "19-1.png"
+      ],
+      "hasHalal": false,
+      "siteUrl": "https://www.nolab.kr/@eitherand",
+      "x": 69.99,
+      "y": 64.52
+    },
+    {
+      "id": 20,
+      "brandName": "AURA",
+      "companyName": "POTEGAR",
+      "companyNameEn": "",
+      "category": "beauty",
+      "categoryText": "K-Beauty",
+      "productName": "Basic Skincare Products",
+      "productNameEn": "",
+      "description": "포테가르의 기초화장품 제품입니다.",
+      "productImages": [
+        "20-1.png"
+      ],
+      "hasHalal": false,
+      "siteUrl": "https://bndstore.net/",
+      "x": 69.79,
+      "y": 40.96
+    },
+    {
+      "id": 21,
+      "brandName": "AURA",
+      "companyName": "Blanc Dubu Co.,Ltd.",
+      "companyNameEn": "",
+      "category": "beauty",
+      "categoryText": "K-Beauty",
+      "productName": "Basic Skincare Products",
+      "productNameEn": "",
+      "description": "주식회사 블랑두부의 기초화장품 제품입니다.",
+      "productImages": [
+        "21-1.png"
+      ],
+      "hasHalal": false,
+      "siteUrl": "https://blancdubu.us/",
+      "x": 35.9,
+      "y": 40.76
+    },
+    {
+      "id": 22,
+      "brandName": "AURA",
+      "companyName": "BRAND GENOME Co., Ltd.",
+      "companyNameEn": "",
+      "category": "beauty",
+      "categoryText": "K-Beauty",
+      "productName": "Makeup Products &\n Eyebrow and Lash Care (Brow Tinting/Bleaching, DIY Lash Perm)",
+      "productNameEn": "",
+      "description": "주식회사 브랜드지놈의 색조화장품, 아이브로우·속눈썹 케어(브로우 염색·탈색, 셀프 래쉬펌) 제품입니다.",
+      "productImages": [
+        "22-1.png"
+      ],
+      "hasHalal": false,
+      "siteUrl": "https://entropy-global.com/",
+      "x": 37.45,
+      "y": 57.03
+    },
+    {
+      "id": 23,
+      "brandName": "AURA",
+      "companyName": "COSMO BLOSSOM INC.",
+      "companyNameEn": "",
+      "category": "beauty",
+      "categoryText": "K-Beauty",
+      "productName": "Skincare & Sun Care Products",
+      "productNameEn": "",
+      "description": "코스모블라썸 주식회사의 기초화장품/선케어 제품입니다.",
+      "productImages": [
+        "23-1.png"
+      ],
+      "hasHalal": false,
+      "siteUrl": "https://www.instagram.com/campusblossom/",
+      "x": 32.34,
+      "y": 64.32
+    },
+    {
+      "id": 24,
+      "brandName": "AURA",
+      "companyName": "ESG Holdings Co., Ltd.",
+      "companyNameEn": "",
+      "category": "beauty",
+      "categoryText": "K-Beauty",
+      "productName": "Basic Skincare Products",
+      "productNameEn": "",
+      "description": "이에스지홀딩스(주)의 기초화장품 제품입니다.",
+      "productImages": [
+        "24-1.png"
+      ],
+      "hasHalal": false,
+      "siteUrl": "https://en.sigeumchi.com/",
+      "x": 57.64,
+      "y": 48.38
+    },
+    {
+      "id": 25,
+      "brandName": "AURA",
+      "companyName": "Nico Medical Co., Ltd.",
+      "companyNameEn": "",
+      "category": "beauty",
+      "categoryText": "K-Beauty",
+      "productName": "Acne Patches",
+      "productNameEn": "",
+      "description": "주식회사 니코메디칼의 여드름 패치 제품입니다.",
+      "productImages": [
+        "25-1.png"
+      ],
+      "hasHalal": false,
+      "siteUrl": "https://m.gngkgoods.com/#/pages/shop/detail?pid=1211723",
+      "x": 32.73,
+      "y": 56.89
+    },
+    {
+      "id": 26,
+      "brandName": "AURA",
+      "companyName": "Lab for you Co.,ltd.",
+      "companyNameEn": "",
+      "category": "beauty",
+      "categoryText": "K-Beauty",
+      "productName": "Basic Skincare Products",
+      "productNameEn": "",
+      "description": "(주)랩포유의 기초화장품 제품입니다.",
       "productImages": [
         "26-1.png"
       ],
       "hasHalal": false,
-      "siteUrl": "https://en.laraclara.co.kr/",
-      "x": 56.84,
-      "y": 64
+      "siteUrl": "https://www.amazon.com/dp/B07PF163KM?lv=shuf&social_share=cm_sw_r_cp_ud_dp_Y1YA3YPK0MGTFTE46DNN&channelId=751&ref_=cm_sw_r_cp_ud_dp_Y1YA3YPK0MGTFTE46DNN&plpRedirect=mhFallback",
+      "x": 37.8,
+      "y": 48.11
     },
     {
       "id": 27,
       "brandName": "AURA",
-      "companyName": "kiftcompany",
+      "companyName": "LALACHUU",
       "companyNameEn": "",
       "category": "beauty",
       "categoryText": "K-Beauty",
-      "productName": "Basic skincare products",
+      "productName": "Skincare & Makeup Products",
       "productNameEn": "",
-      "description": "키프트컴퍼니의 기초화장품 제품입니다.",
+      "description": "(주)라라츄의 기초, 색조화장품 제품입니다.",
       "productImages": [
         "27-1.png"
       ],
       "hasHalal": false,
-      "siteUrl": "https://www.amazon.com/dp/B0DQKT13MW",
-      "x": 70.63,
-      "y": 56.3
+      "siteUrl": "https://en.lalachuu.com/",
+      "x": 42.19,
+      "y": 64.32
     },
     {
       "id": 28,
       "brandName": "AURA",
-      "companyName": "VIDAN & CO INC",
+      "companyName": "The Growth Co., Ltd.",
       "companyNameEn": "",
       "category": "beauty",
       "categoryText": "K-Beauty",
-      "productName": "Basic skincare products, Haircare products",
+      "productName": "Beauty Devices & Skincare Products",
       "productNameEn": "",
-      "description": "(주)비단앤컴퍼니의 기초화장품/헤어케어 제품입니다.",
+      "description": "주식회사 더그로스의 뷰티 디바이스/기초 화장품 제품입니다.",
       "productImages": [
         "28-1.png"
       ],
       "hasHalal": false,
-      "siteUrl": "https://www.amazon.com/stores/VIDAN/page/CC901EE2-23C8-4C38-8615-6CAF66E91352?lp_asin=B0GDDNJJJG&ref_=ast_bln",
-      "x": 31.68,
-      "y": 56.48
+      "siteUrl": "https://theglowm.us/",
+      "x": 30.67,
+      "y": 56.69
     },
     {
       "id": 29,
       "brandName": "AURA",
-      "companyName": "THE ROUNDED CO.",
+      "companyName": "CAYCLLY CO., LTD",
       "companyNameEn": "",
       "category": "beauty",
       "categoryText": "K-Beauty",
-      "productName": "Basic skincare products",
+      "productName": "Basic Skincare Products",
       "productNameEn": "",
-      "description": "더라운디드의 기초화장품 제품입니다.",
+      "description": "(주)케이클리의 기초화장품 제품입니다.",
       "productImages": [
         "29-1.png"
       ],
       "hasHalal": false,
-      "siteUrl": "https://www.klow.kr/basedon",
+      "siteUrl": "https://www.amazon.com/dp/B0FKB9P8RC?lv=shuf&fbclid=PAb21jcAVK_R9leHRuA2FlbQIxMQBwZG9mAnNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABp0_fes9R6k0Kcn-TtpElVwkVlhu5Db-gCu0naSSqsMr3JLCCZY9W7vqvRiQW_aem_6ppoLdMzBXV7v297p6PjPA&utm_medium=social&utm_source=ig&utm_content=link_in_bio&channelId=500&plpRedirect=mhFallback",
       "x": 43.68,
       "y": 64.31
     },
     {
       "id": 30,
       "brandName": "AURA",
-      "companyName": "RED HEELS",
+      "companyName": "SNcosmetic",
       "companyNameEn": "",
       "category": "beauty",
       "categoryText": "K-Beauty",
-      "productName": "color cosmetics",
+      "productName": "Basic Skincare Products",
       "productNameEn": "",
-      "description": "레드힐스의 색조화장품 제품입니다.",
+      "description": "SN코스메틱의 기초화장품 제품입니다.",
       "productImages": [
         "30-1.png"
       ],
       "hasHalal": false,
-      "siteUrl": "https://linktr.ee/noonKer",
-      "x": 41.86,
-      "y": 64.16
+      "siteUrl": "https://www.qoo10.jp/gmkt.inc/Search/Brand.aspx?brandno=143877",
+      "x": 68.1,
+      "y": 48.72
     },
     {
       "id": 31,
       "brandName": "AURA",
-      "companyName": "JCRE Co.,Ltd",
+      "companyName": "DOINGWHAT Co., Ltd.",
       "companyNameEn": "",
       "category": "beauty",
       "categoryText": "K-Beauty",
-      "productName": "Basic skincare products, color cosmetics",
+      "productName": "Skincare (Men's Tone-Up Lotion) /\n Sun Care (Sun Stick, Sun Powder) /\n Makeup Products (Concealer Pencil) /\n Hair Care (Styling Essence, Hair Spray)",
       "productNameEn": "",
-      "description": "(주)제이크리컴퍼니의 기초화장품 / 색조화장품 제품입니다.",
+      "description": "주식회사 두잉왓의 기초화장품(남성 톤업 로션) / 선케어(선스틱, 선파우더) / 색조화장품(컨실러 펜슬) / 헤어케어(스타일링 에센스, 헤어 스프레이) 제품입니다.",
       "productImages": [
         "31-1.png"
       ],
       "hasHalal": false,
-      "siteUrl": "https://www.amazon.com/-/ko/stores/l%C4%93filleo/page/878B288F-39E4-44A8-A98F-61EE7F17981D",
-      "x": 43.19,
-      "y": 40.28
+      "siteUrl": "https://global.musinsa.com/us/brand/doingwhat?gender=A&sortCode=POPULAR",
+      "x": 68.01,
+      "y": 40.35
     },
     {
       "id": 32,
       "brandName": "AURA",
-      "companyName": "Suncloud International Co., Ltd.",
+      "companyName": "DIRE Co., Ltd.",
       "companyNameEn": "",
       "category": "beauty",
       "categoryText": "K-Beauty",
-      "productName": "Basic skincare products",
+      "productName": "Basic Skincare Products",
       "productNameEn": "",
-      "description": "(주)썬클라우드인터내셔널의 기초화장품(기능성) 제품입니다.",
+      "description": "(주)디르의 기초화장품 제품입니다.",
       "productImages": [
         "32-1.png"
       ],
       "hasHalal": false,
-      "siteUrl": "https://linktr.ee/JDXKIREI_Japan",
-      "x": 30.29,
-      "y": 48.31
+      "siteUrl": "https://www.qoo10.jp/shop/dire",
+      "x": 43.58,
+      "y": 56.55
     },
     {
       "id": 33,
       "brandName": "AURA",
-      "companyName": "The Growth Co., Ltd.",
+      "companyName": "Be the MUSE Co., Ltd.",
       "companyNameEn": "",
       "category": "beauty",
       "categoryText": "K-Beauty",
-      "productName": "Beauty device, Basic skincare products",
+      "productName": "Basic Skincare Products",
       "productNameEn": "",
-      "description": "주식회사 더그로스의 뷰티 디바이스/기초 화장품 제품입니다.",
+      "description": "주식회사 비더뮤즈의 기초화장품 제품입니다.",
       "productImages": [
         "33-1.png"
       ],
       "hasHalal": false,
-      "siteUrl": "https://theglowm.us/",
-      "x": 32.51,
-      "y": 64.08
+      "siteUrl": "https://www.qoo10.jp/shop/mabellemuse",
+      "x": 36.59,
+      "y": 48.18
     },
     {
       "id": 34,
       "brandName": "AURA",
-      "companyName": "REMELA Co.,Ltd",
+      "companyName": "ANDUS",
       "companyNameEn": "",
       "category": "beauty",
       "categoryText": "K-Beauty",
-      "productName": "Color cosmetics, suncare products, basic skincare products, beauty tools",
+      "productName": "Scalp & Hair Care",
       "productNameEn": "",
-      "description": "주식회사 리멜라의 색조 화장품 / 선케어 화장품 / 기초케어 화장품 / 뷰티 소품 제품입니다.",
+      "description": "앤어스의 두피/헤어케어 제품입니다.",
       "productImages": [
         "34-1.png"
       ],
       "hasHalal": false,
-      "siteUrl": "https://www.qoo10.jp/shop/remela",
-      "x": 69.89,
-      "y": 40.59
+      "siteUrl": "https://www.amazon.com/Leave-Scalp-Treatment-Serum-Lightweight/dp/B0G8H47P3C",
+      "x": 32.37,
+      "y": 40.42
     },
     {
       "id": 35,
       "brandName": "AURA",
-      "companyName": "SKINREVERSELAB CO., LTD.",
+      "companyName": "FROMVEGAN Co., Ltd.",
       "companyNameEn": "",
       "category": "beauty",
       "categoryText": "K-Beauty",
-      "productName": "Basic skincare products",
+      "productName": "Basic Skincare Products",
       "productNameEn": "",
-      "description": "스킨리버스랩주식회사의 기초화장품 제품입니다.",
+      "description": "㈜프롬비건의 기초화장품 제품입니다.",
       "productImages": [
         "35-1.png"
       ],
       "hasHalal": false,
-      "siteUrl": "https://jolse.com/category/logically-skin/1315/",
-      "x": 59.09,
-      "y": 56.46
+      "siteUrl": "https://www.chorokchorong.com/",
+      "x": 58.63,
+      "y": 56.28
     },
     {
       "id": 36,
       "brandName": "AURA",
-      "companyName": "CS Global Cosmetic",
+      "companyName": "KINIKORA Co., Ltd.",
       "companyNameEn": "",
-      "category": "beauty",
-      "categoryText": "K-Beauty",
-      "productName": "Basic skincare products",
+      "category": "food",
+      "categoryText": "K-Food",
+      "productName": "Tteokbokki & Rabokki",
       "productNameEn": "",
-      "description": "씨에스 글로벌코스메틱의 기초화장품 제품입니다.",
+      "description": "(주)끼니코라의 떡볶이,라볶이 제품입니다.",
       "productImages": [
         "36-1.png"
       ],
       "hasHalal": false,
-      "siteUrl": "http://en.csglobalcosmetic.com/",
-      "x": 56.83,
-      "y": 48.06
+      "siteUrl": "https://kinikora.com/",
+      "x": 8.23,
+      "y": 65.82
     },
     {
       "id": 37,
       "brandName": "AURA",
-      "companyName": "GLOKIN Inc.",
+      "companyName": "LADY K Co., Ltd.",
       "companyNameEn": "",
       "category": "beauty",
       "categoryText": "K-Beauty",
-      "productName": "Basic skincare products, color cosmetics",
+      "productName": "Skincare & Sun Care Products",
       "productNameEn": "",
-      "description": "주식회사 글로킨의 기초화장품/색조화장품 제품입니다.",
+      "description": "(주)래이디케이의 기초화장품/선케어 제품입니다.",
       "productImages": [
         "37-1.png"
       ],
-      "hasHalal": false,
-      "siteUrl": "https://glokinkorea.com/Product/Detail/view/pid/17/cid/102",
-      "x": 59.27,
-      "y": 48.06
+      "hasHalal": true,
+      "siteUrl": "https://lsoulle.cafe24.com/shop2/",
+      "x": 91.39,
+      "y": 65.68
     },
     {
       "id": 38,
       "brandName": "AURA",
-      "companyName": "CHOICELAB",
+      "companyName": "GEWISSEN",
       "companyNameEn": "",
       "category": "beauty",
       "categoryText": "K-Beauty",
-      "productName": "Basic skincare products",
+      "productName": "Basic Skincare Products",
       "productNameEn": "",
-      "description": "초이스의 기초화장품 제품입니다.",
+      "description": "(주)게비센의 기초화장품 제품입니다.",
       "productImages": [
         "38-1.png"
       ],
       "hasHalal": false,
-      "siteUrl": "https://essante.kr/en",
-      "x": 64.36,
-      "y": 48.13
+      "siteUrl": "https://alpenmoor1618.com/",
+      "x": 41.56,
+      "y": 56.62
     },
     {
       "id": 39,
-      "brandName": "AURA",
-      "companyName": "TSK International",
-      "companyNameEn": "",
-      "category": "beauty",
-      "categoryText": "K-Beauty",
-      "productName": "Basic skincare products, body care products",
-      "productNameEn": "",
-      "description": "(주)티에스케이인터내셔널의 스킨케어, 바디케어 제품입니다.",
-      "productImages": [
-        "39-1.png"
-      ],
-      "hasHalal": false,
-      "siteUrl": "https://muez.co.kr/",
-      "x": 36.36,
-      "y": 56.15
-    },
-    {
-      "id": 40,
-      "brandName": "AURA",
-      "companyName": "RUNOBO",
-      "companyNameEn": "",
-      "category": "beauty",
-      "categoryText": "K-Beauty",
-      "productName": "Basic skincare products",
-      "productNameEn": "",
-      "description": "루노보의 기초화장품 제품입니다.",
-      "productImages": [
-        "40-1.png"
-      ],
-      "hasHalal": false,
-      "siteUrl": "https://linktr.ee/beaulivery",
-      "x": 36.71,
-      "y": 40.28
-    },
-    {
-      "id": 41,
-      "brandName": "AURA",
-      "companyName": "SELOF",
-      "companyNameEn": "",
-      "category": "beauty",
-      "categoryText": "K-Beauty",
-      "productName": "Inner care(feminine care) products",
-      "productNameEn": "",
-      "description": "새롭의 이너케어(페미닌케어) 제품입니다.",
-      "productImages": [
-        "41-1.png"
-      ],
-      "hasHalal": false,
-      "siteUrl": "https://www.qoo10.jp/shop/NUCLID",
-      "x": 37.64,
-      "y": 56.3
-    },
-    {
-      "id": 42,
-      "brandName": "AURA",
-      "companyName": "Meong Seok Global Corp",
-      "companyNameEn": "",
-      "category": "beauty",
-      "categoryText": "K-Beauty",
-      "productName": "Haircare products",
-      "productNameEn": "",
-      "description": "멍석글로벌 주식회사의 화장품/ 헤어, 두피 케어 제품입니다.",
-      "productImages": [
-        "42-1.png"
-      ],
-      "hasHalal": false,
-      "siteUrl": "https://www.amazon.com/mimosu",
-      "x": 29.75,
-      "y": 56.4
-    },
-    {
-      "id": 43,
-      "brandName": "AURA",
-      "companyName": "mille de fleur co.,Ltd.",
-      "companyNameEn": "",
-      "category": "beauty",
-      "categoryText": "K-Beauty",
-      "productName": "Basic skincare products",
-      "productNameEn": "",
-      "description": "주식회사 밀드플레르의 기초화장품 제품입니다.",
-      "productImages": [
-        "43-1.png"
-      ],
-      "hasHalal": true,
-      "siteUrl": "https://eng.mdfleur.com/",
-      "x": 97.79,
-      "y": 47.43
-    },
-    {
-      "id": 44,
-      "brandName": "AURA",
-      "companyName": "FARMTOGLOBAL INC",
-      "companyNameEn": "",
-      "category": "food",
-      "categoryText": "K-Food",
-      "productName": "Snack",
-      "productNameEn": "",
-      "description": "주식회사 팜투글로벌의 스낵 제품입니다.",
-      "productImages": [
-        "44-1.png"
-      ],
-      "hasHalal": false,
-      "siteUrl": "https://shopee.sg/farmtoglobal.sg",
-      "x": 2.37,
-      "y": 55.06
-    },
-    {
-      "id": 45,
-      "brandName": "AURA",
-      "companyName": "S-Crew Co.,Ltd",
-      "companyNameEn": "",
-      "category": "food",
-      "categoryText": "K-Food",
-      "productName": "Noodle product",
-      "productNameEn": "",
-      "description": "(주)에스크루의 기타면류(대체면, 단백질면) 제품입니다.",
-      "productImages": [
-        "45-1.png"
-      ],
-      "hasHalal": false,
-      "siteUrl": "https://hanpoom.com/products/%EC%8B%9C%EC%A6%88%EB%84%90-%EB%A7%88%EC%BC%93-99kcal-%EA%B3%A0%EB%8B%A8%EB%B0%B1-%EB%A9%B4%ED%94%84%EB%A1%9C-130g",
-      "x": 3.39,
-      "y": 63.46
-    },
-    {
-      "id": 46,
-      "brandName": "AURA",
-      "companyName": "Namu International",
-      "companyNameEn": "",
-      "category": "food",
-      "categoryText": "K-Food",
-      "productName": "Snack",
-      "productNameEn": "",
-      "description": "주식회사 나무인터내셔널의 스낵 제품입니다.",
-      "productImages": [
-        "46-1.png"
-      ],
-      "hasHalal": true,
-      "siteUrl": "https://www.amazon.com/dp/B0H33GS1V5",
-      "x": 92.01,
-      "y": 48.76
-    },
-    {
-      "id": 47,
-      "brandName": "AURA",
-      "companyName": "INNOFOODKOREA CO.,LTD.",
-      "companyNameEn": "",
-      "category": "food",
-      "categoryText": "K-Food",
-      "productName": "Beverages",
-      "productNameEn": "",
-      "description": "이노푸드코리아 주식회사의 음료 제품입니다.",
-      "productImages": [
-        "47-1.png"
-      ],
-      "hasHalal": true,
-      "siteUrl": "https://www.innofoodkorea.net/",
-      "x": 95.79,
-      "y": 73.81
-    },
-    {
-      "id": 48,
-      "brandName": "AURA",
-      "companyName": "Dalmda Food",
-      "companyNameEn": "",
-      "category": "food",
-      "categoryText": "K-Food",
-      "productName": "Snack",
-      "productNameEn": "",
-      "description": "닮다푸드의 스낵 제품입니다.",
-      "productImages": [
-        "48-1.png"
-      ],
-      "hasHalal": true,
-      "siteUrl": "https://m.site.naver.com/1KZlF",
-      "x": 91.13,
-      "y": 66.1
-    },
-    {
-      "id": 49,
-      "brandName": "AURA",
-      "companyName": "Tophealth",
-      "companyNameEn": "",
-      "category": "food",
-      "categoryText": "K-Food",
-      "productName": "Health functional foods, others processed products",
-      "productNameEn": "",
-      "description": "(주)탑헬스의 건강기능식품 / 기타가공품 제품입니다.",
-      "productImages": [
-        "49-1.png"
-      ],
-      "hasHalal": true,
-      "siteUrl": "https://tophmall.com",
-      "x": 92.88,
-      "y": 66.41
-    },
-    {
-      "id": 50,
       "brandName": "AURA",
       "companyName": "Seven&Six",
       "companyNameEn": "",
       "category": "beauty",
       "categoryText": "K-Beauty",
-      "productName": "Perfume",
+      "productName": "Fragrance",
       "productNameEn": "",
       "description": "세븐앤식스의 향수 제품입니다.",
       "productImages": [
-        "50-1.png"
+        "39-1.png"
       ],
       "hasHalal": false,
       "siteUrl": "https://smartstore.naver.com/7n6",
-      "x": 62.77,
-      "y": 48.06
+      "x": 30.35,
+      "y": 47.91
     },
     {
-      "id": 51,
+      "id": 40,
       "brandName": "AURA",
-      "companyName": "Seo A Co,. Ltd.",
+      "companyName": "MINKI",
       "companyNameEn": "",
       "category": "beauty",
       "categoryText": "K-Beauty",
-      "productName": "Skincare",
+      "productName": "Hair Styling Accessories",
       "productNameEn": "",
-      "description": "서아의 스킨케어 제품입니다.",
+      "description": "밍크아이의 헤어도구 제품입니다.",
       "productImages": [
-        "51-1.png"
+        "40-1.png"
       ],
       "hasHalal": false,
-      "siteUrl": "www.damtone.com",
-      "x": 57.94,
-      "y": 39.96
+      "siteUrl": "https://www.amazon.com/Volumizing-Booster-Long-Lasting-Ergonomic-Mornings/dp/B0DHGFH4Y9/ref=",
+      "x": 30.64,
+      "y": 40.69
     },
     {
-      "id": 52,
+      "id": 41,
       "brandName": "AURA",
-      "companyName": "BEAUTY SEEKERS Co.,Ltd.",
+      "companyName": "Scentsuper",
       "companyNameEn": "",
       "category": "beauty",
       "categoryText": "K-Beauty",
-      "productName": "Basic skincare products",
+      "productName": "Hand Cream / Diffuser / Body Mist",
       "productNameEn": "",
-      "description": "뷰티씨커스의 기초화장품 제품입니다.",
+      "description": "주식회사 향슈퍼의 핸드크림/디퓨저/바디미스트 제품입니다.",
       "productImages": [
-        "52-1.png"
+        "41-1.png"
       ],
       "hasHalal": false,
-      "siteUrl": "https://www.amazon.com/s?k=from+zero+ex+pdrn&crid=3NIRRK43FMINJ&sprefix=from+zero+ex+pd%2Caps%2C304&ref=nb_sb_noss",
-      "x": 35.9,
-      "y": 48.06
+      "siteUrl": "https://objegrance.com/",
+      "x": 31.97,
+      "y": 48.38
     },
     {
-      "id": 53,
+      "id": 42,
       "brandName": "AURA",
-      "companyName": "UNIC GLOBAL",
-      "companyNameEn": "",
-      "category": "beauty",
-      "categoryText": "K-Beauty",
-      "productName": "Basic skincare products",
-      "productNameEn": "",
-      "description": "유니씨글로벌의 기초화장품 제품입니다.",
-      "productImages": [
-        "53-1.png"
-      ],
-      "hasHalal": false,
-      "siteUrl": "https://klow.kr/abelty",
-      "x": 68.89,
-      "y": 48.44
-    },
-    {
-      "id": 54,
-      "brandName": "AURA",
-      "companyName": "BUENOBIO., Ltd.",
-      "companyNameEn": "",
-      "category": "beauty",
-      "categoryText": "K-Beauty",
-      "productName": "Basic skincare products",
-      "productNameEn": "",
-      "description": "브에노바이오의 기초화장품 제품입니다.",
-      "productImages": [
-        "54-1.png"
-      ],
-      "hasHalal": true,
-      "siteUrl": "https://bueno-bio.com",
-      "x": 96.41,
-      "y": 62.84
-    },
-    {
-      "id": 55,
-      "brandName": "AURA",
-      "companyName": "RENEWALLIFE Co., Ltd.",
+      "companyName": "Skybio Co., Ltd.",
       "companyNameEn": "",
       "category": "food",
       "categoryText": "K-Food",
       "productName": "Snack",
       "productNameEn": "",
-      "description": "리뉴얼라이프의 스낵 제품입니다.",
+      "description": "(주)하늘바이오 농업회사법인의 스낵 제품입니다.",
+      "productImages": [
+        "42-1.png"
+      ],
+      "hasHalal": true,
+      "siteUrl": "https://en.ohs.co.kr/",
+      "x": 97.32,
+      "y": 48.45
+    },
+    {
+      "id": 43,
+      "brandName": "AURA",
+      "companyName": "DOOY",
+      "companyNameEn": "",
+      "category": "food",
+      "categoryText": "K-Food",
+      "productName": "Beverages (Plant-Based Colored Soy Milk / \nBreakfast Replacement Soy Milk)",
+      "productNameEn": "",
+      "description": "두이의 음료 (식물성 컬러 두유 / 아침 대용 두유) 제품입니다.",
+      "productImages": [
+        "43-1.png"
+      ],
+      "hasHalal": false,
+      "siteUrl": "https://www.dooy.co.kr/brand/index.html",
+      "x": 2.75,
+      "y": 47.84
+    },
+    {
+      "id": 44,
+      "brandName": "AURA",
+      "companyName": "Cure Nology Co.,Ltd.",
+      "companyNameEn": "",
+      "category": "beauty",
+      "categoryText": "K-Beauty",
+      "productName": "Basic Skincare Products",
+      "productNameEn": "",
+      "description": "큐어놀로지(주)의 기초화장품 제품입니다.",
+      "productImages": [
+        "44-1.png"
+      ],
+      "hasHalal": false,
+      "siteUrl": "http://www.lelaffe.com/",
+      "x": 59.01,
+      "y": 40.21
+    },
+    {
+      "id": 45,
+      "brandName": "AURA",
+      "companyName": "Inc. Hearim Cosmetic",
+      "companyNameEn": "",
+      "category": "beauty",
+      "categoryText": "K-Beauty",
+      "productName": "Basic Skincare Products",
+      "productNameEn": "",
+      "description": "주식회사 헤아림코스메틱의 기초화장품 제품입니다.",
+      "productImages": [
+        "45-1.png"
+      ],
+      "hasHalal": false,
+      "siteUrl": "https://eng.hearimcosmetic.com/",
+      "x": 67.43,
+      "y": 64.45
+    },
+    {
+      "id": 46,
+      "brandName": "AURA",
+      "companyName": "WANNABE COSMETIC CO.,LTD.",
+      "companyNameEn": "",
+      "category": "beauty",
+      "categoryText": "K-Beauty",
+      "productName": "Basic Skincare Products",
+      "productNameEn": "",
+      "description": "(주)워너비코스메틱의 기초화장품 제품입니다.",
+      "productImages": [
+        "46-1.png"
+      ],
+      "hasHalal": false,
+      "siteUrl": "https://orjena-global.com/",
+      "x": 62.51,
+      "y": 56.28
+    },
+    {
+      "id": 47,
+      "brandName": "AURA",
+      "companyName": "SKINCODING",
+      "companyNameEn": "",
+      "category": "beauty",
+      "categoryText": "K-Beauty",
+      "productName": "Basic Skincare Products",
+      "productNameEn": "",
+      "description": "스킨코딩의 기초화장품 제품입니다.",
+      "productImages": [
+        "47-1.png"
+      ],
+      "hasHalal": false,
+      "siteUrl": "https://linktr.ee/skincoding",
+      "x": 62.75,
+      "y": 40.48
+    },
+    {
+      "id": 48,
+      "brandName": "AURA",
+      "companyName": "Inno Food Korea Co., Ltd.",
+      "companyNameEn": "",
+      "category": "food",
+      "categoryText": "K-Food",
+      "productName": "Soy Milk",
+      "productNameEn": "",
+      "description": "이노푸드코리아의 식품(두유) 제품입니다.",
+      "productImages": [
+        "48-1.png"
+      ],
+      "hasHalal": true,
+      "siteUrl": "https://www.innofoodkorea.net/",
+      "x": 91.5,
+      "y": 39.53
+    },
+    {
+      "id": 49,
+      "brandName": "AURA",
+      "companyName": "COSBIO Co., Ltd.",
+      "companyNameEn": "",
+      "category": "beauty",
+      "categoryText": "K-Beauty",
+      "productName": "Basic Skincare Products",
+      "productNameEn": "",
+      "description": "(주)코스바이오의 기초화장품 제품입니다.",
+      "productImages": [
+        "49-1.png"
+      ],
+      "hasHalal": false,
+      "siteUrl": "https://en.heor.co.kr/",
+      "x": 64.35,
+      "y": 40.35
+    },
+    {
+      "id": 50,
+      "brandName": "AURA",
+      "companyName": "MOHRS KOREA INC.",
+      "companyNameEn": "",
+      "category": "food",
+      "categoryText": "K-Food",
+      "productName": "Chickpea Snacks / Processed Legume Products",
+      "productNameEn": "",
+      "description": "주식회사 모어스코리아의 병아리콩 간식 / 두류가공품 제품입니다.",
+      "productImages": [
+        "50-1.png"
+      ],
+      "hasHalal": true,
+      "siteUrl": "https://mohrskorea.com/#nagut",
+      "x": 96.95,
+      "y": 75.28
+    },
+    {
+      "id": 51,
+      "brandName": "AURA",
+      "companyName": "BRIDGEJ",
+      "companyNameEn": "",
+      "category": "beauty",
+      "categoryText": "K-Beauty",
+      "productName": "Basic Skincare Products",
+      "productNameEn": "",
+      "description": "브릿지제이의 기초화장품 제품입니다.",
+      "productImages": [
+        "51-1.png"
+      ],
+      "hasHalal": false,
+      "siteUrl": "https://daolaofficial.com/ko",
+      "x": 67.57,
+      "y": 56.15
+    },
+    {
+      "id": 52,
+      "brandName": "AURA",
+      "companyName": "Rose Road Co., Ltd.",
+      "companyNameEn": "",
+      "category": "beauty",
+      "categoryText": "K-Beauty",
+      "productName": "Basic Skincare Products",
+      "productNameEn": "",
+      "description": "(주)로즈로드의 기초화장품 제품입니다.",
+      "productImages": [
+        "52-1.png"
+      ],
+      "hasHalal": false,
+      "siteUrl": "https://narinfla.com/global/en-products.html",
+      "x": 37.47,
+      "y": 40.35
+    },
+    {
+      "id": 53,
+      "brandName": "AURA",
+      "companyName": "CHANNEL SWAN Co., Ltd. (OAVO)",
+      "companyNameEn": "",
+      "category": "beauty",
+      "categoryText": "K-Beauty",
+      "productName": "Skincare (Serum, Sun Serum, Peel-Off Mask)",
+      "productNameEn": "",
+      "description": "(주)채널스완의 기초화장품(스킨케어 - 세럼, 선세럼, 필오프 마스크) 제품입니다.",
+      "productImages": [
+        "53-1.png"
+      ],
+      "hasHalal": false,
+      "siteUrl": "https://www.oavo.global/",
+      "x": 41.07,
+      "y": 48.52
+    },
+    {
+      "id": 54,
+      "brandName": "AURA",
+      "companyName": "Just Star Trading",
+      "companyNameEn": "",
+      "category": "food",
+      "categoryText": "K-Food",
+      "productName": "Seasoned Seaweed",
+      "productNameEn": "",
+      "description": "저스트스타트레이딩의 조미김 제품입니다.",
+      "productImages": [
+        "54-1.png"
+      ],
+      "hasHalal": true,
+      "siteUrl": "https://en.sgfoods.co.kr/",
+      "x": 7.84,
+      "y": 39.46
+    },
+    {
+      "id": 55,
+      "brandName": "AURA",
+      "companyName": "HOYOUNG FOOD CO., LTD.",
+      "companyNameEn": "",
+      "category": "food",
+      "categoryText": "K-Food",
+      "productName": "Food / Noodles & Wide Glass Noodles / Ready-to-Cook Meals (HMR) / Tteokbokki Products",
+      "productNameEn": "",
+      "description": "주식회사 호영식품의 식품 / 면류·분모자 / 간편조리식품(HMR) / 떡볶이류 제품입니다.",
       "productImages": [
         "55-1.png"
       ],
       "hasHalal": true,
-      "siteUrl": "https://renewallife.com/default/main/us.php",
-      "x": 90.6,
-      "y": 38.64
+      "siteUrl": "https://bunmoja.com/eng/",
+      "x": 4.86,
+      "y": 73.71
     }
   ]
 }
